@@ -1,0 +1,5 @@
+{
+  "name": "Expense Pilot",
+  "description": "A futuristic, AI-powered financial tracking application that categorizes monthly spending from transaction statements using Gemini models.",
+  "requestFramePermissions": []
+}
